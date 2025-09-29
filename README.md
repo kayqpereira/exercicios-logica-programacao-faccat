@@ -1,6 +1,6 @@
 # 📘 Exercícios de Lógica de Programação
 
-Este projeto reúne a resolução dos **exercícios 5 a 43** da apostila *Exercícios de Lógica de Programação - Algoritmos* (Profa. Flávia Pereira de Carvalho), implementados no **VisualG**.
+Este projeto reúne a resolução dos **exercícios de introdução** e dos **exercícios 5 a 43** da apostila *Exercícios de Lógica de Programação - Algoritmos* (Profa. Flávia Pereira de Carvalho), implementados no **VisualG**.
 
 O objetivo é **praticar e fortalecer a lógica de programação**, utilizando problemas simples que envolvem cálculos, comparações e tomadas de decisão.
 Esses exercícios servem como base para quem está começando e deseja futuramente aplicar a lógica em linguagens como Python, C ou Java.
@@ -26,8 +26,21 @@ Esses exercícios servem como base para quem está começando e deseja futuramen
 
 ---
 
+
 ## 📑 Lista de Exercícios
 
+### Exercícios Introdutórios
+- **Área do Círculo** → Calcula a área de um círculo.
+- **Área do Quadrado** → Calcula a área de um quadrado.
+- **Área do Trapézio** → Calcula a área de um trapézio.
+- **Área do Triângulo** → Calcula a área de um triângulo.
+- **Divisão** → Realiza a divisão entre dois números.
+- **Multiplicação** → Realiza a multiplicação entre dois números.
+- **Soma** → Realiza a soma entre dois números.
+- **Subtração** → Realiza a subtração entre dois números.
+- **Sucessor do Número** → Lê um número e mostra o seu sucessor.
+
+### Exercícios 5 a 43
 - **Exercício 5** → Lê um número e mostra o seu antecessor.
 - **Exercício 6** → Calcula a área de um retângulo.
 - **Exercício 7** → Converte idade em anos, meses e dias para apenas dias.
@@ -71,4 +84,5 @@ Esses exercícios servem como base para quem está começando e deseja futuramen
 ---
 
 ✍️ **Baseado em:** Apostila da Profa. Flávia Pereira de Carvalho.
+
 💻 **Objetivo:** Estudo e prática de lógica de programação.
