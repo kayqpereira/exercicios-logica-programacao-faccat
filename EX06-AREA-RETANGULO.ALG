@@ -1,24 +1,25 @@
-Algoritmo "ex06-area-retangulo"
+algoritmo "ex06-area-retangulo"
 // Disciplina  : [Lógica de Programação]
 // Professor   : Jailson Costa dos Santos
 // Descrição   : Calcula a área de um retângulo a partir da base e altura.
 // Autor(a)    : Kayque Pereira da Silva
 // Data atual  : 03/09/2025
-Var
+var
    // Seção de Declarações das variáveis
    base: real
    altura: real
    area: real
 
-Inicio
-   // Seção de Comandos, procedimento, funções, operadores, etc...
-   Escreva("Digite a base do triangulo: ")
-   Leia(base)
+inicio
+   // Seção de Comandos, procedimentos, funções, operadores, etc...
+   escreva("Digite a base do retângulo: ")
+   leia(base)
 
-   Escreva("Digite a altura do triangulo: ")
-   Leia(altura)
+   escreva("Digite a altura do retângulo: ")
+   leia(altura)
 
-   area <- (base * altura) / 2
-   
-   Escreva("A área do triângulo é ", area)
-Fimalgoritmo
+   area <- base * altura
+
+   escreval("A área do retângulo é", area)
+
+fimalgoritmo
